@@ -15,6 +15,8 @@ permalink: /ru/unity/mirrasdk/device
 bool isMobile = MirraSDK.Device.IsMobile;
 ```
 
+В вебе `IsMobile` равно `true`, если основной указатель неточный, как на сенсорных экранах. На CrazyGames оно берется из типа устройства, который сообщает CrazyGames: телефоны и планшеты считаются мобильными, компьютеры нет, в том числе с сенсорным экраном (см. [CrazyGames](crazygames)).
+
 Получить тип операционной системы:
 
 ```csharp

@@ -10,8 +10,10 @@ permalink: /ru/unity/mirrasdk/payments
 Проверить есть ли внутриигровые покупки в окружении где открыта игра:
 
 ```csharp
-bool isAvailable = MirraSDK.Payments.IsAvailable;
+bool isAvailable = MirraSDK.Payments.IsPaymentsAvailable;
 ```
+
+Читайте его после инициализации MirraSDK. На площадках, которые не предоставляют покупки через MirraSDK, например на CrazyGames, оно равно `false`: скройте кнопки покупок и выдавайте товары другим способом.
 
 Начать покупку товара:
 

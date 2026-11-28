@@ -10,8 +10,10 @@ permalink: /en/unity/mirrasdk/payments
 Check if in-game purchases are available in the environment where the game is running:
 
 ```csharp
-bool isAvailable = MirraSDK.Payments.IsAvailable;
+bool isAvailable = MirraSDK.Payments.IsPaymentsAvailable;
 ```
+
+Read it after MirraSDK is initialized. On platforms that do not offer payments through MirraSDK, such as CrazyGames, it is `false`: hide purchase buttons and offer the items in another way.
 
 Start a product purchase:
 

@@ -38,3 +38,7 @@ Set the audio pause state:
 ```csharp
 MirraSDK.Audio.Pause = true;
 ```
+
+## Platform Mute
+
+Some platforms have their own sound setting. On CrazyGames MirraSDK follows its mute setting: while it is on, the audio volume stays `0`, and values set through `MirraSDK.Audio.Volume` are kept and applied when it goes off. Games that write `AudioListener.volume` directly can break this, which is one more reason to use `MirraSDK.Audio.Volume`.
