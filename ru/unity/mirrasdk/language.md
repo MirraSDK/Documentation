@@ -14,3 +14,7 @@ permalink: /ru/unity/mirrasdk/language
 ```csharp
 LanguageType languageType = MirraSDK.Language.Current;
 ```
+
+Если веб-площадка не сообщает язык, решает язык браузера. Белорусский, казахский и узбекский (`be`, `kk`, `uz`) возвращают `Russian`, украинский возвращает `Ukrainian`. Любой другой неподдерживаемый язык возвращает `English`.
+
+На CrazyGames язык берется из локали, которую сообщает CrazyGames, и никогда из браузера; без локали он `English` (см. [CrazyGames](crazygames)).

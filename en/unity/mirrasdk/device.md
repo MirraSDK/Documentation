@@ -15,6 +15,8 @@ Check if the device is mobile:
 bool isMobile = MirraSDK.Device.IsMobile;
 ```
 
+On the web `IsMobile` is `true` when the primary pointer is coarse, as on touch screens. On CrazyGames it comes from the device type CrazyGames reports: phones and tablets are mobile, desktops are not, also with a touch screen (see [CrazyGames](crazygames)).
+
 Get the operating system type:
 
 ```csharp
