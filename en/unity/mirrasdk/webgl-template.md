@@ -9,6 +9,10 @@ permalink: /en/unity/mirrasdk/webgl-template
 
 The MirraGames WebGL template shows a loading screen with a progress bar, keeps the page from scrolling and reports load errors on the page instead of in a browser dialog. Select it in `Player Settings > Resolution and Presentation > WebGL Template`. Its options are template tags in the same section; an empty tag keeps the default.
 
+### Installing the Template
+
+The template lives in the [MirraGamesTemplate](https://github.com/MirraSDK/MirraGamesTemplate) repository; the SDK package does not bundle it. Download the latest release and copy its contents into a folder of your project such as `Assets/WebGLTemplates/MirraGamesTemplate`, then select that folder in the WebGL Template setting. To update the template, replace the contents of the folder with a newer release.
+
 ### Template Tags
 
 1. `CRAZYGAMES_SDK`: `true` loads the CrazyGames SDK as the first script of the page, which CrazyGames requires. Only the value `true` turns it on; an empty value or `false` leaves the script out. Set it only for CrazyGames builds (see [CrazyGames](crazygames)).
