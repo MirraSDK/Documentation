@@ -13,6 +13,8 @@ WebGL-шаблон MirraGames показывает экран загрузки �
 
 Шаблон находится в репозитории [MirraGamesTemplate](https://github.com/MirraSDK/MirraGamesTemplate); в пакет SDK он не входит. Скачайте последний релиз и скопируйте его содержимое в папку проекта, например `Assets/WebGLTemplates/MirraGamesTemplate`, затем выберите эту папку в настройке WebGL Template. Чтобы обновить шаблон, замените содержимое папки файлами более нового релиза.
 
+Сборки для YouTube Playables используют отдельный шаблон из репозитория [YouTubePlayablesTemplate](https://github.com/MirraSDK/YouTubePlayablesTemplate). Он устанавливается так же.
+
 ### Теги шаблона
 
 1. `CRAZYGAMES_SDK`: `true` загружает CrazyGames SDK первым скриптом страницы, как требует CrazyGames. Включает его только значение `true`; пустое значение или `false` оставляют скрипт выключенным. Задавайте его только для сборок под CrazyGames (см. [CrazyGames](crazygames)).

@@ -13,6 +13,8 @@ The MirraGames WebGL template shows a loading screen with a progress bar, keeps 
 
 The template lives in the [MirraGamesTemplate](https://github.com/MirraSDK/MirraGamesTemplate) repository; the SDK package does not bundle it. Download the latest release and copy its contents into a folder of your project such as `Assets/WebGLTemplates/MirraGamesTemplate`, then select that folder in the WebGL Template setting. To update the template, replace the contents of the folder with a newer release.
 
+Builds for YouTube Playables use a separate template from the [YouTubePlayablesTemplate](https://github.com/MirraSDK/YouTubePlayablesTemplate) repository. It is installed the same way.
+
 ### Template Tags
 
 1. `CRAZYGAMES_SDK`: `true` loads the CrazyGames SDK as the first script of the page, which CrazyGames requires. Only the value `true` turns it on; an empty value or `false` leaves the script out. Set it only for CrazyGames builds (see [CrazyGames](crazygames)).
