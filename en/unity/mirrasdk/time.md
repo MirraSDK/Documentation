@@ -30,3 +30,11 @@ Get the current holiday:
 ```csharp
 HolidayType holiday = MirraSDK.Time.CurrentHoliday;
 ```
+
+## Automatic Pause on the Web
+
+On the web MirraSDK pauses the game, through `MirraSDK.Time.Scale` and the audio, while:
+
+1. The tab is hidden.
+2. An interstitial or rewarded ad is shown.
+3. The game has lost focus, for example after a click outside the game frame. If the browser does not report the focus coming back, the next click, tap or key press in the game ends this pause. On CrazyGames a loss of focus does not pause the game at all.
