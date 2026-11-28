@@ -77,6 +77,8 @@ Request data saving:
 MirraSDK.Data.Save();
 ```
 
+On the web, saving is batched: a requested save is written within a few seconds. When the page is hidden or closed, a pending save is written at once, so progress made right before the player switches tabs or leaves is kept. If the browser blocks site storage, the game still starts and keeps its progress for the session only.
+
 Check if data exists for a key:
 
 ```csharp
