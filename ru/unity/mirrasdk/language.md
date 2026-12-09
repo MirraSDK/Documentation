@@ -1,20 +1,4 @@
 ---
-title: Локализация
-nav_order: 100
-nav_group: mirrasdk-ru
 permalink: /ru/unity/mirrasdk/language
+redirect_to: https://mirragamesai.github.io/MirraGamesDocs/ru/mirrasdk/api/environment/language/
 ---
-
-# Локализация
-
-Нужно обязательно привязывать локализацию игры к языку, возвращаемому свойством ниже, чтобы пройти модерацию на большинстве веб-площадок.
-
-Получить текущий язык платформы:
-
-```csharp
-LanguageType languageType = MirraSDK.Language.Current;
-```
-
-Если веб-площадка не сообщает язык, решает язык браузера. Белорусский, казахский и узбекский (`be`, `kk`, `uz`) возвращают `Russian`, украинский возвращает `Ukrainian`. Любой другой неподдерживаемый язык возвращает `English`.
-
-На CrazyGames язык берется из локали, которую сообщает CrazyGames, и никогда из браузера; без локали он `English` (см. [CrazyGames](crazygames)).

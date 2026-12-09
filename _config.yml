@@ -1,5 +1,6 @@
-title: Roman Lee シ
-theme: jekyll-theme-minimal
+title: MirraSDK Documentation
 permalink: /:title/
-gems:
+plugins:
   - jekyll-redirect-from
+exclude:
+  - README.md
